@@ -1,0 +1,32 @@
+{
+  "name": "giftlo-website",
+  "version": "1.0.0",
+  "description": "A beautiful, modern website for Giftlo - Social Gift Giving App",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "giftlo",
+    "gift-giving",
+    "social-networking",
+    "wishlist",
+    "birthday-reminders",
+    "landing-page",
+    "responsive-design"
+  ],
+  "author": "Giftlo Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/giftlo/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/giftlo/website/issues"
+  },
+  "homepage": "https://giftlo.app",
+  "devDependencies": {},
+  "dependencies": {}
+}
